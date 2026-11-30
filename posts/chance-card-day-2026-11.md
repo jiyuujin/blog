@@ -3,7 +3,7 @@ layout: Article.tsx
 publish_date: 2026-11-27
 title: 'カラオケ採点でビンゴ 毎月 27 日は「チャンスカードの日」'
 description: '毎月 27 日に作ったゲームでは、ゾロ目やバラエティマスの開封でお助け・妨害カードが必ず出ます。'
-slug: chance-card-day-on-november-2026
+slug: chance-card-day-2026-11
 reaction: 🎴
 category: karaoke-bingo
 tags:
