@@ -270,7 +270,6 @@ export default ({
       </div>
     </footer>
 
-    <script src="https://rocket-form.nekohack.me/loader.js?id=blog-interview" />
     <script src="https://rocket-form.nekohack.me/loader.js?id=blog-pay" />
   </>
 );
